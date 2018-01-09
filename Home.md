@@ -6,7 +6,7 @@ Welcome to the team-drip wiki!
 
 **Topic:** Investigate on vegetation phenology trend and cycle during drought in Murray Darling Basin based on remote sensing data (MODIS or LANDSAT)
 
-**Relevance and Novelty:** why is this important and useful.? For whom? What decisions will it support?	1. MDB is important in terms of water resources, agriculture (food production) etc, 2. understand the vegetation change during drought across temporal and spatial scales, high resolution focus 3.drought management, risk assessment, recovery, agricuture impliments for climatologically sensitive regions(arid/semi-arid areas) 
+**Relevance and Novelty:** _Why is this important and useful? For whom?_ MDB is important in terms of water resources, agriculture (food production) etc,   Understand the vegetation change during drought across temporal and spatial scales, high resolution focus  _What decisions will it support?_ Drought management, risk assessment, recovery, agricuture impliments for climatologically sensitive regions(arid/semi-arid areas) 
 
 **Methodology:** We will use DEA to access MODIS data for the MDBA using a .shp polygon.   MODIS bands will be used to calculate vegetation/drought indices (e.g. NDVI , EVI, SPI, AI)  for regions of interest (e.g., catchment scale, specific land cover type)   Time-series analysis will be performed on subregions to detect changes in phenologic cycles, trends, and seasonal extremes in VIs/DIs.  We will start with a single MODIS image and test index sensitivities over time by evaluating index max, mins, and stdevs.  We can compare the index time series with gridded meteorologic variables (rainfall/temp)
 
