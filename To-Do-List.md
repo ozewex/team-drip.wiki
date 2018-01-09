@@ -1,3 +1,4 @@
+# Project
 1) Learn how to import MODIS data.
 -Note: Talk to someone who is more familiar with MODIS data and products?
 Do we want to start with a derived product such as EVI/NDVI?  Or start from processed data and calculate our own?  (jbw - I'd prefer to start from the processed data with individual bands.)
@@ -9,4 +10,7 @@ Do we want to start with a derived product such as EVI/NDVI?  Or start from proc
 
 Other:
 
-Dealing with NaNs - interpolating spatially or temporally - probably interpolate spatially since difference in nearby pixels is likely to be less than difference in time steps.  
+Dealing with NaNs - interpolating spatially or temporally - probably interpolate spatially since difference in nearby pixels is likely to be less than difference in time steps. 
+
+# Technical
+1) Set up individual branches for working on our code.
