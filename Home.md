@@ -1,6 +1,6 @@
 Welcome to the team-drip wiki!
 
-**Title:** Land surface phenology during drought in Murray Darling Basin based on remote sensing data (MODIS or LANDSAT)
+**Title:** Team DrIP (**Dr**ought **I**nfluence on **P**henology)
 
 **Members:**	Rong Gan, Shuci Liu, Jennifer Wurtzel
 
