@@ -1,7 +1,7 @@
 # Data 
 [MODIS products](https://lpdaac.usgs.gov/dataset_discovery/modis/modis_products_table)
 
-[Accessing NCI Data](https://github.com/nre900/Data-Intensive-Workshop-Sep-2017/blob/master/Sep-2017/05_Python_Data_Examples_I/Python_DataAccessBasics.ipynb) _Jupyter Notebook for accessing data through THREDDS_
+[NCI/Python Data Access Example Codes](https://github.com/nre900/Data-Intensive-Workshop-Sep-2017/tree/master/Sep-2017/05_Python_Data_Examples_I) _Jupyter Notebooks for accessing NCI data through THREDDS_
 
 # Software
 
