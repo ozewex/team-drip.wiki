@@ -4,7 +4,7 @@
 
 [MODIS Tiles](https://modis-land.gsfc.nasa.gov/MODLAND_grid.html) _Info about MODIS coordinate-tile system.  Includes tile calculator._
 
-[NCI MODIS data](https://geonetwork.nci.org.au/geonetwork/srv/eng/catalog.search#/metadata/f3905_6032_5461_7930)
+[NCI MODIS data](https://datacatalogue.nci.org.au/metadata/0406/f3633_7369_2730_8213)
 
 [NCI/Python Data Access Example Codes](https://github.com/nre900/Data-Intensive-Workshop-Sep-2017/tree/master/Sep-2017/05_Python_Data_Examples_I) _Jupyter Notebooks for accessing NCI data through THREDDS_
 
