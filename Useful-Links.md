@@ -1,6 +1,7 @@
 # Data and User Guides
 ### Note: Links do NOT open in new tab.
 [MODIS products](https://lpdaac.usgs.gov/dataset_discovery/modis/modis_products_table) _List of MODIS products and resolutions_
+
 [MODIS Tiles](https://modis-land.gsfc.nasa.gov/MODLAND_grid.html) _Info about MODIS coordinate-tile system.  Includes tile calculator._
 
 [NCI/Python Data Access Example Codes](https://github.com/nre900/Data-Intensive-Workshop-Sep-2017/tree/master/Sep-2017/05_Python_Data_Examples_I) _Jupyter Notebooks for accessing NCI data through THREDDS_
