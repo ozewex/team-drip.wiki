@@ -3,9 +3,9 @@
 
 [NCI/Python Data Access Example Codes](https://github.com/nre900/Data-Intensive-Workshop-Sep-2017/tree/master/Sep-2017/05_Python_Data_Examples_I) _Jupyter Notebooks for accessing NCI data through THREDDS_
 
-[DEA User Guide] (http://geoscienceaustralia.github.io/digitalearthau/index.html) _User guide for Geoscience Australia's Digital Earth Australia_
+[DEA User Guide](http://geoscienceaustralia.github.io/digitalearthau/index.html) _User guide for Geoscience Australia's Digital Earth Australia_
 
-[Datacube Read the Docs] (https://datacube-core.readthedocs.io/en/stable/) _Documentation for accessing the Datacube in NCI_
+[Datacube Read the Docs](https://datacube-core.readthedocs.io/en/stable/) _Documentation for accessing the Datacube in NCI_
 
 # Software
 
