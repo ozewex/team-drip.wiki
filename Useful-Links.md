@@ -4,6 +4,8 @@
 
 [MODIS Tiles](https://modis-land.gsfc.nasa.gov/MODLAND_grid.html) _Info about MODIS coordinate-tile system.  Includes tile calculator._
 
+[NCI MODIS data](https://geonetwork.nci.org.au/geonetwork/srv/eng/catalog.search#/metadata/f3905_6032_5461_7930)
+
 [NCI/Python Data Access Example Codes](https://github.com/nre900/Data-Intensive-Workshop-Sep-2017/tree/master/Sep-2017/05_Python_Data_Examples_I) _Jupyter Notebooks for accessing NCI data through THREDDS_
 
 [DEA User Guide](http://geoscienceaustralia.github.io/digitalearthau/index.html) _User guide for Geoscience Australia's Digital Earth Australia_
