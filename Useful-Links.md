@@ -12,7 +12,9 @@
 
 [Datacube Read the Docs](https://datacube-core.readthedocs.io/en/stable/) _Documentation for accessing the Datacube in NCI_
 
-# Software
+# Software/Packages
+
+[Geoviews](http://geo.holoviews.org/) _Python Package for visualizing geographic data with interactive sliding bars_
 
 [TIMESAT](http://web.nateko.lu.se/timesat/timesat.asp?cat=0) _Software package to analyse time-series of satellite sensor data_
 
