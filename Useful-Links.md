@@ -20,6 +20,6 @@
 
 # Cheat Sheets
 
-[Git](https://www.git-tower.com/blog/content/posts/54-git-cheat-sheet/git-cheat-sheet-large01.png) _Handy guide to Git command line_
+[Git](https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf) _Handy guide to Git command line_
 
 [Git commands](https://github.com/ozewex/team-drip/blob/master/references/github_changes_note) _list of Git commands compiled by Rong_
