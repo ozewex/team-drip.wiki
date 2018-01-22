@@ -25,3 +25,5 @@
 [Pandas-resample](http://pandas.pydata.org/pandas-docs/stable/timeseries.html#offset-aliases) _offset aliases for working with time series in xarray/pandas_
 
 [Git commands](https://github.com/ozewex/team-drip/blob/master/references/github_changes_note) _list of Git commands compiled by Rong_
+
+[matplotlib colormaps](https://matplotlib.org/users/colormaps.html#list-colormaps)
