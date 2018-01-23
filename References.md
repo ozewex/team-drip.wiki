@@ -7,3 +7,5 @@ Broich, M., Huete, A., Tulbure, M.G., Ma, X., Xin, Q., Paget, M., Restrepo-Coupe
 
 Wu, C., Gonsamo, A., Gough, C.M., Chen, J.M., Xu, S. (2014), Modeling growing season phenology in North American forests using seasonal mean vegetation indices from MODIS. Remote Sensing of Environment 147, 79-88. https://doi.org/10.1016/j.rse.2014.03.001.
 
+Parallel computing with dask
+http://xarray.pydata.org/en/stable/dask.html
